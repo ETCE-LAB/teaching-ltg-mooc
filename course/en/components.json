@@ -8022,6 +8022,10 @@
       "_classes": "",
       "_percentInviewVertical": 50
     },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
     "_tutor": {
       "_isInherited": true,
       "_type": "notify",
@@ -8032,10 +8036,6 @@
         "text": "{{_globals._extensions._tutor.hideFeedback}}",
         "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
       }
-    },
-    "_pageLevelProgress": {
-      "_isEnabled": true,
-      "_isCompletionIndicatorEnabled": false
     },
     "_vanilla": {
       "_textAlignment": {
@@ -8050,7 +8050,7 @@
       "ogv": "",
       "webm": "",
       "mp3": "",
-      "source": "https://youtu.be/P7Y0szRF9K4",
+      "source": "https://youtu.be/tehFI9FmHL8",
       "type": "video/youtube",
       "poster": "",
       "cc": []
