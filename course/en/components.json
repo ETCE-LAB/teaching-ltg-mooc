@@ -31520,9 +31520,9 @@
     "_isVisible": true,
     "_isResetOnRevisit": "false",
     "_isA11yCompletionDescriptionEnabled": true,
-    "title": "Lecture Recording: L05",
-    "displayTitle": "Lecture Recording: L05",
-    "body": "<p><strong>Watch the lecture recording for Lecture L05 - Developing Circularity.</strong></p>",
+    "title": "Lecture Recording: L06",
+    "displayTitle": "Lecture Recording: L06",
+    "body": "<p><strong>Watch the lecture recording for Lecture L06 -&nbsp;Sustainability and Political (In) Action</strong></p>",
     "_id": "6afc0f4d4843c72074094c48",
     "_parentId": "6afc0f404843c7207409475c",
     "_type": "component",
@@ -31531,6 +31531,10 @@
       "_isEnabled": false,
       "_classes": "",
       "_percentInviewVertical": 50
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
     },
     "_tutor": {
       "_isInherited": true,
@@ -31542,10 +31546,6 @@
         "text": "{{_globals._extensions._tutor.hideFeedback}}",
         "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
       }
-    },
-    "_pageLevelProgress": {
-      "_isEnabled": true,
-      "_isCompletionIndicatorEnabled": false
     },
     "_vanilla": {
       "_textAlignment": {
@@ -31560,7 +31560,7 @@
       "ogv": "",
       "webm": "",
       "mp3": "",
-      "source": "https://youtu.be/P7Y0szRF9K4",
+      "source": "https://youtu.be/BJxhXTS5Fsw",
       "type": "video/youtube",
       "poster": "",
       "cc": []
