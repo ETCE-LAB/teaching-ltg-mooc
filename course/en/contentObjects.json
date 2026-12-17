@@ -1198,7 +1198,7 @@
   {
     "title": "Lecture 8",
     "displayTitle": "Lecture 8",
-    "body": "<p>This lecture is about</p><ul><li>Carbon capture and storage</li><li>Alternative sources of energy</li></ul><p>&nbsp;</p>",
+    "body": "<p>This lecture is about</p><ul><li>Complex Societies</li></ul><p>&nbsp;</p>",
     "_classes": "",
     "subtitle": "",
     "pageBody": "<p>This lecture offers a strong ethical foundation on the relationship between the Circular Economy, Circular Societies, and Technology.&nbsp;</p><p><span>Below are the lecture recordings, slides, and exercises for this lecture. Clicking the links will redirect you to the TU Clausthal video server and our publicly available teaching materials on GitHub.</span></p>",
@@ -1226,9 +1226,9 @@
       "_classes": "",
       "_percentInviewVertical": 50
     },
-    "_resources": {
+    "_bookmarking": {
       "_isEnabled": true,
-      "_resourcesItems": []
+      "_level": "inherit"
     },
     "_pageLevelProgress": {
       "_isEnabled": true,
@@ -1236,9 +1236,9 @@
       "_isCompletionIndicatorEnabled": false,
       "_excludeAssessments": false
     },
-    "_bookmarking": {
+    "_resources": {
       "_isEnabled": true,
-      "_level": "inherit"
+      "_resourcesItems": []
     },
     "_boxMenu": {
       "_renderAsGroup": false
